@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Paths · Marketing attribution</title><link rel="stylesheet" href="./style.css"></head>
+<body><main><header><p>Marketing attribution lab</p><h1>Credit Paths</h1>
+<p>Who gets credit for a sale when a shopper visits more than once?</p></header>
+<section aria-labelledby="rule"><h2 id="rule">Assign the revenue</h2>
+<div class="controls"><label>Orders<select id="scope"><option value="">All three orders</option></select></label>
+<label>Credit rule<select id="model"><option value="first">First touch</option><option value="last">Last touch</option><option value="linear">Equal per visit</option></select></label></div>
+<p id="summary" role="status"></p><div id="totals"></div></section>
+<section aria-labelledby="trail"><h2 id="trail">Follow the money</h2><div id="orders"></div></section>
+<footer>Fictional completed orders in USD. Assigned credit describes a rule. Measuring whether a visit caused a sale requires other evidence.</footer>
+</main><script type="module" src="./app.mjs"></script></body></html>
